@@ -1,0 +1,14 @@
+E:\Belajar Pemrograman\belajar_csharp\EmployeeManagementSystem\obj\Debug\net10.0\EmployeeManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+E:\Belajar Pemrograman\belajar_csharp\EmployeeManagementSystem\obj\Debug\net10.0\EmployeeManagementSystem.AssemblyInfoInputs.cache
+E:\Belajar Pemrograman\belajar_csharp\EmployeeManagementSystem\obj\Debug\net10.0\EmployeeManagementSystem.AssemblyInfo.cs
+E:\Belajar Pemrograman\belajar_csharp\EmployeeManagementSystem\obj\Debug\net10.0\EmployeeManagementSystem.csproj.CoreCompileInputs.cache
+E:\Belajar Pemrograman\belajar_csharp\EmployeeManagementSystem\bin\Debug\net10.0\EmployeeManagementSystem.exe
+E:\Belajar Pemrograman\belajar_csharp\EmployeeManagementSystem\bin\Debug\net10.0\EmployeeManagementSystem.deps.json
+E:\Belajar Pemrograman\belajar_csharp\EmployeeManagementSystem\bin\Debug\net10.0\EmployeeManagementSystem.runtimeconfig.json
+E:\Belajar Pemrograman\belajar_csharp\EmployeeManagementSystem\bin\Debug\net10.0\EmployeeManagementSystem.dll
+E:\Belajar Pemrograman\belajar_csharp\EmployeeManagementSystem\bin\Debug\net10.0\EmployeeManagementSystem.pdb
+E:\Belajar Pemrograman\belajar_csharp\EmployeeManagementSystem\obj\Debug\net10.0\EmployeeManagementSystem.dll
+E:\Belajar Pemrograman\belajar_csharp\EmployeeManagementSystem\obj\Debug\net10.0\refint\EmployeeManagementSystem.dll
+E:\Belajar Pemrograman\belajar_csharp\EmployeeManagementSystem\obj\Debug\net10.0\EmployeeManagementSystem.pdb
+E:\Belajar Pemrograman\belajar_csharp\EmployeeManagementSystem\obj\Debug\net10.0\EmployeeManagementSystem.genruntimeconfig.cache
+E:\Belajar Pemrograman\belajar_csharp\EmployeeManagementSystem\obj\Debug\net10.0\ref\EmployeeManagementSystem.dll
